@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Control Room - Ghana Stock Buddy</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/admin.css">
+    <link rel="stylesheet" href="css/mobile.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <img src="assets/logos/logo.png" alt="Ghana Stock Buddy Logo">
+                <h1>Ghana Stock Buddy</h1>
+            </div>
+            <ul>
+                <li><a href="index.html">Dashboard</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                <li><a href="news.html">News</a></li>
+                <li><a href="alerts.html">Alerts</a></li>
+                <li><a href="lessons.html">Lessons</a></li>
+                <li><a href="battle.html">Battle</a></li>
+                <li><a href="admin.html" class="active">Admin</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="admin-page">
+        <div id="admin-login-container">
+            <h2>Admin Access</h2>
+            <p>Enter the demo access token to manage the app.</p>
+            <input type="password" id="admin-token-input" placeholder="Enter demo token">
+            <button id="admin-login-btn">Login</button>
+            <p id="login-error" class="error-message" style="display:none;">Invalid token.</p>
+        </div>
+
+        <div id="admin-controls-container" style="display:none;">
+            <h2>Control Room</h2>
+            
+            <section id="news-editor">
+                <h3>Edit News (news.json)</h3>
+                <textarea id="news-json-editor" rows="15"></textarea>
+                <button id="save-news-btn">Save News to LocalStorage</button>
+                <p class="warning"><strong>Note:</strong> This only saves to your browser's localStorage for this demo. It does not edit the actual file.</p>
+            </section>
+
+            <section id="global-settings">
+                <h3>Global Settings</h3>
+                <div class="settings-group">
+                    <label for="global-alerts-toggle">Globally Disable All Alerts:</label>
+                    <input type="checkbox" id="global-alerts-toggle">
+                </div>
+            </section>
+
+            <section id="app-data-management">
+                <h3>App Data Management</h3>
+                <button id="download-state-btn">Download App State (JSON)</button>
+                <button id="clear-storage-btn" class="danger">Clear All LocalStorage Data</button>
+            </section>
+
+            <section id="security-warning">
+                <h3>Security Notice for Developers</h3>
+                <p class="warning"><strong>TODO:</strong> This is a demo-only admin panel with client-side authentication. For a production environment, replace this entire page with a secure, server-side authentication and backend API to manage application data.</p>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Ghana Stock Buddy. All data is for informational purposes only.</p>
+    </footer>
+
+    <script src="js/admin.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            console.log('Admin Page Loaded');
+            initializeAppAdmin();
+        });
+    </script>
+</body>
+</html>

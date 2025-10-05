@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ghana Stock Buddy - Dashboard</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+    <link rel="stylesheet" href="css/mobile.css">
+    <!-- TODO: Add favicon -->
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <img src="assets/logos/logo.png" alt="Ghana Stock Buddy Logo">
+                <h1>Ghana Stock Buddy</h1>
+            </div>
+            <ul>
+                <li><a href="index.html" class="active">Dashboard</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                <li><a href="news.html">News</a></li>
+                <li><a href="alerts.html">Alerts</a></li>
+                <li><a href="lessons.html">Lessons</a></li>
+                <li><a href="battle.html">Battle</a></li>
+                <li><a href="admin.html">Admin</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="dashboard-page">
+        <div class="offline-banner" id="offline-banner" style="display: none;">
+            <p>⚠️ Offline Mode - showing cached prices. Data may be outdated.</p>
+        </div>
+
+        <section id="top-movers">
+            <h2>Top Movers</h2>
+            <div class="movers-container" id="top-movers-container">
+                <!-- Stock cards will be dynamically inserted here -->
+            </div>
+        </section>
+
+        <section id="watchlist">
+            <h2>My Watchlist</h2>
+            <div class="watchlist-container" id="watchlist-container">
+                <!-- Watchlist stock cards will be dynamically inserted here -->
+            </div>
+        </section>
+        
+        <aside id="right-sidebar">
+            <div id="daily-digest" class="widget">
+                <h3>Daily Digest</h3>
+                <div id="digest-content">
+                    <!-- Digest content will be dynamically inserted here -->
+                </div>
+            </div>
+            <div id="ai-helper" class="widget">
+                <h3>Stock Buddy Helper</h3>
+                <div id="ai-chat-box">
+                    <div id="ai-responses"></div>
+                    <input type="text" id="ai-input" placeholder="Ask: 'Top gainers?'">
+                    <button id="ai-ask-btn">Ask</button>
+                    <button id="ai-voice-btn">🎤</button>
+                </div>
+            </div>
+        </aside>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Ghana Stock Buddy. All data is for informational purposes only.</p>
+    </footer>
+
+    <!-- EmailJS SDK -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+
+    <!-- App Scripts -->
+    <script src="js/helpers.js"></script>
+    <script src="js/emailjs-integration.js"></script>
+    <script src="js/api.js"></script>
+    <script src="js/formatters.js"></script>
+    <script src="js/ui.js"></script>
+    <script src="js/data.js"></script>
+    <script src="js/alerts.js"></script>
+    <script src="js/portfolio.js"></script>
+    <script src="js/news.js"></script>
+    <script src="js/voice.js"></script>
+    <script src="js/ai-helper.js"></script>
+    
+    <script>
+        // Initialize the dashboard page
+        document.addEventListener('DOMContentLoaded', () => {
+            console.log('Ghana Stock Buddy Dashboard Loaded');
+            // Initial data load
+            loadDashboardData();
+            // Setup UI handlers
+            initializeUI();
+        });
+    </script>
+</body>
+</html>

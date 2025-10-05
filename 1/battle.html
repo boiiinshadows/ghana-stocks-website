@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stock Battle - Ghana Stock Buddy</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+    <link rel="stylesheet" href="css/mobile.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <img src="assets/logos/logo.png" alt="Ghana Stock Buddy Logo">
+                <h1>Ghana Stock Buddy</h1>
+            </div>
+            <ul>
+                <li><a href="index.html">Dashboard</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                <li><a href="news.html">News</a></li>
+                <li><a href="alerts.html">Alerts</a></li>
+                <li><a href="lessons.html">Lessons</a></li>
+                <li><a href="battle.html" class="active">Battle</a></li>
+                <li><a href="admin.html">Admin</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="battle-page">
+        <h2>Stock Battle! 🥊</h2>
+        <p>Pick two stocks and guess which one will perform better today!</p>
+
+        <section id="battle-setup">
+            <div class="competitor-selection">
+                <h3>Player 1</h3>
+                <input type="text" id="stock1-symbol" placeholder="Enter Stock 1 Symbol">
+            </div>
+            <div class="vs">VS</div>
+            <div class="competitor-selection">
+                <h3>Player 2</h3>
+                <input type="text" id="stock2-symbol" placeholder="Enter Stock 2 Symbol">
+            </div>
+            <button id="start-battle-btn">Start Battle</button>
+        </section>
+
+        <section id="battle-arena" style="display:none;">
+            <div id="battle-results">
+                <!-- Battle results will be shown here -->
+            </div>
+            <div id="guess-winner">
+                <h3>Who will win?</h3>
+                <button id="guess-stock1-btn"></button>
+                <button id="guess-stock2-btn"></button>
+            </div>
+        </section>
+
+        <section id="leaderboard">
+            <h2>Leaderboard 🏆</h2>
+            <ol id="leaderboard-list">
+                <!-- Leaderboard will be populated from localStorage -->
+            </ol>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Ghana Stock Buddy. All data is for informational purposes only.</p>
+    </footer>
+
+    <script src="js/battle.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            console.log('Battle Page Loaded');
+            initializeBattlePage();
+        });
+    </script>
+</body>
+</html>

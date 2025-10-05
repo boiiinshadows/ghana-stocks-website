@@ -1,0 +1,39 @@
+/* Admin Page Specific Styles */
+
+#admin-page h2 {
+    border-bottom: 2px solid var(--primary-color);
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+#admin-login-container {
+    max-width: 400px;
+    margin: 2rem auto;
+    text-align: center;
+}
+
+#admin-controls-container section {
+    margin-top: 2rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid #eee;
+}
+
+#news-json-editor {
+    width: 100%;
+    min-height: 300px;
+    font-family: monospace;
+    background-color: #fdfdfd;
+    border: 1px solid #ccc;
+    border-radius: var(--border-radius);
+}
+
+.settings-group {
+    display: flex;
+    align-items: center;
+    margin-bottom: 1rem;
+}
+
+.settings-group label {
+    font-weight: bold;
+    margin-right: 1rem;
+}

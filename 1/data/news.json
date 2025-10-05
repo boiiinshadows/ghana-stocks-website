@@ -1,0 +1,38 @@
+[
+    {
+        "id": 1,
+        "headline": "GCB Bank Announces Strong Q3 Profits",
+        "summary": "GCB Bank Plc reported a 15% increase in third-quarter profits, citing strong growth in their loan portfolio and digital banking services. The bank remains optimistic about the upcoming fiscal year.",
+        "link": "#",
+        "tags": ["GCB", "Banking", "Earnings"],
+        "sentiment": "positive",
+        "emoji": "📈"
+    },
+    {
+        "id": 2,
+        "headline": "MTN Ghana Expands 5G Network to Kumasi",
+        "summary": "MTN has successfully rolled out its 5G network in major parts of Kumasi, promising faster speeds and new opportunities for businesses and consumers in the region.",
+        "link": "#",
+        "tags": ["MTNGH", "Telecom", "Technology"],
+        "sentiment": "positive",
+        "emoji": "📡"
+    },
+    {
+        "id": 3,
+        "headline": "Oil Prices Fluctuate, Affecting TOTAL Stock",
+        "summary": "Global oil price volatility has led to minor fluctuations in the stock price of TotalEnergies Marketing Ghana. Analysts are watching the market closely for future trends.",
+        "link": "#",
+        "tags": ["TOTAL", "Energy", "Oil"],
+        "sentiment": "neutral",
+        "emoji": "⛽"
+    },
+    {
+        "id": 4,
+        "headline": "Unilever Ghana Focuses on Sustainable Packaging",
+        "summary": "Unilever Ghana has launched a new initiative to use 100% recyclable plastic packaging by 2028, a move praised by environmental groups and consumers.",
+        "link": "#",
+        "tags": ["UNIL", "Sustainability", "Consumer Goods"],
+        "sentiment": "positive",
+        "emoji": "♻️"
+    }
+]

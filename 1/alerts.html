@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alerts - Ghana Stock Buddy</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+    <link rel="stylesheet" href="css/mobile.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <img src="assets/logos/logo.png" alt="Ghana Stock Buddy Logo">
+                <h1>Ghana Stock Buddy</h1>
+            </div>
+            <ul>
+                <li><a href="index.html">Dashboard</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                <li><a href="news.html">News</a></li>
+                <li><a href="alerts.html" class="active">Alerts</a></li>
+                <li><a href="lessons.html">Lessons</a></li>
+                <li><a href="battle.html">Battle</a></li>
+                <li><a href="admin.html">Admin</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="alerts-page">
+        <section id="alert-settings">
+            <h2>Notification Settings</h2>
+            <div class="settings-group">
+                <label for="email-notifications">Enable Email Alerts:</label>
+                <input type="checkbox" id="email-notifications-toggle">
+            </div>
+            <div class="settings-group" id="email-input-container">
+                <label for="global-email">Notification Email:</label>
+                <input type="email" id="global-email-input" placeholder="your.email@example.com">
+                <button id="save-email-btn">Save Email</button>
+            </div>
+             <div class="settings-group">
+                <label for="daily-digest-toggle">Enable Daily Digest:</label>
+                <input type="checkbox" id="daily-digest-toggle">
+            </div>
+        </section>
+
+        <section id="create-alert">
+            <h2>Create New Alert</h2>
+            <form id="create-alert-form">
+                <input type="text" id="alert-symbol" placeholder="Stock Symbol" required>
+                <select id="alert-type" required>
+                    <option value="price_above">Price Rises Above</option>
+                    <option value="price_below">Price Drops Below</option>
+                    <option value="percent_move">Moves by %</option>
+                    <option value="trend_signal">Trend Signal Is</option>
+                </select>
+                <input type="number" id="alert-value" placeholder="Value" required step="any">
+                <select id="alert-signal" style="display:none;">
+                    <option value="rocket">Rocket 🚀</option>
+                    <option value="falling">Falling 🔴</option>
+                </select>
+                <button type="submit">Create Alert</button>
+            </form>
+        </section>
+
+        <section id="active-alerts">
+            <h2>My Active Alerts</h2>
+            <div id="active-alerts-container">
+                <!-- Active alerts will be dynamically inserted here -->
+            </div>
+        </section>
+
+        <section id="triggered-alerts-log">
+            <h2>Triggered Alerts Log</h2>
+            <div id="triggered-alerts-log-container">
+                <!-- Log of triggered alerts will be dynamically inserted here -->
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Ghana Stock Buddy. All data is for informational purposes only.</p>
+    </footer>
+
+    <script src="js/helpers.js"></script>
+    <script src="js/alerts.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            console.log('Alerts Page Loaded');
+            initializeAlertsPage();
+        });
+    </script>
+</body>
+</html>

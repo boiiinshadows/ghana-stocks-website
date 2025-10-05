@@ -1,0 +1,71 @@
+/* Mobile Responsive Styles */
+
+@media (max-width: 768px) {
+    /* Adjust navigation for smaller screens */
+    nav {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    nav ul {
+        flex-direction: column;
+        width: 100%;
+        margin-top: 1rem;
+    }
+
+    nav ul li {
+        margin-left: 0;
+        margin-bottom: 0.5rem;
+        width: 100%;
+    }
+
+    nav ul li a {
+        display: block;
+        text-align: center;
+    }
+
+    /* Adjust dashboard layout */
+    #dashboard-page {
+        grid-template-columns: 1fr; /* Stack columns */
+    }
+
+    #top-movers, #watchlist, #right-sidebar {
+        grid-column: 1 / -1; /* Make all sections full-width */
+    }
+
+    /* Adjust main padding */
+    main {
+        padding: 1rem;
+    }
+    
+    header {
+        padding: 1rem;
+    }
+    
+    /* Make tables scrollable */
+    #holdings-table-container {
+        overflow-x: auto;
+    }
+}
+
+@media (max-width: 480px) {
+    h1 {
+        font-size: 1.8rem;
+    }
+
+    .stock-card {
+        padding: 0.8rem;
+    }
+
+    .card-price {
+        font-size: 1.5rem;
+    }
+
+    .card-change {
+        font-size: 1rem;
+    }
+    
+    .movers-container, .watchlist-container {
+        grid-template-columns: 1fr; /* Single column on very small screens */
+    }
+}

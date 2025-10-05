@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>News & Insights - Ghana Stock Buddy</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+    <link rel="stylesheet" href="css/mobile.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <img src="assets/logos/logo.png" alt="Ghana Stock Buddy Logo">
+                <h1>Ghana Stock Buddy</h1>
+            </div>
+            <ul>
+                <li><a href="index.html">Dashboard</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                <li><a href="news.html" class="active">News</a></li>
+                <li><a href="alerts.html">Alerts</a></li>
+                <li><a href="lessons.html">Lessons</a></li>
+                <li><a href="battle.html">Battle</a></li>
+                <li><a href="admin.html">Admin</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="news-page">
+        <section id="news-feed">
+            <h2>Market News & Headlines</h2>
+            <div class="filter-bar">
+                <label for="news-filter">Filter by stock tag:</label>
+                <input type="text" id="news-filter" placeholder="e.g., GCB">
+            </div>
+            <div id="news-container">
+                <!-- News items will be dynamically inserted here -->
+            </div>
+        </section>
+    </main>
+
+    <div id="news-modal" class="modal" style="display:none;">
+        <div class="modal-content">
+            <span class="close-button">&times;</span>
+            <h2 id="modal-title"></h2>
+            <p id="modal-summary"></p>
+            <a href="#" id="modal-link" target="_blank" rel="noopener noreferrer">Read Full Story</a>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Ghana Stock Buddy. All data is for informational purposes only.</p>
+    </footer>
+
+    <script src="js/news.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            console.log('News Page Loaded');
+            initializeNewsPage();
+        });
+    </script>
+</body>
+</html>
